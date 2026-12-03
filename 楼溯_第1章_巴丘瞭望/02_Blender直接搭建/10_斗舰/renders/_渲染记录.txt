@@ -1,0 +1,1 @@
+C:\Users\pjwly\3D Objects\qiaolou_本地克隆\楼溯_第1章_巴丘瞭望\02_Blender直接搭建\10_斗舰\斗舰.blend: CAM_斗舰_01_船头四分之三, CAM_斗舰_02_船尾四分之三, CAM_斗舰_03_左舷侧视, CAM_斗舰_04_俯视, CAM_斗舰_05_棚上女墙与金鼓

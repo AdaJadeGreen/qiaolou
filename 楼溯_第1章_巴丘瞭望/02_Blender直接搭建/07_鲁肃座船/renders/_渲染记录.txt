@@ -1,0 +1,4 @@
+C:\Users\pjwly\3D Objects\qiaolou_本地克隆\楼溯_第1章_巴丘瞭望\02_Blender直接搭建\07_鲁肃座船\鲁肃座船.blend: CAM_01_船头四分之三, CAM_02_船尾四分之三, CAM_03_左舷侧视, CAM_04_俯视, CAM_05_船头第一人称, CAM_06_甲板回望将军舱, CAM_07_将军舱内, CAM_08_舵与橹
+C:\Users\pjwly\3D Objects\qiaolou_本地克隆\楼溯_第1章_巴丘瞭望\02_Blender直接搭建\07_鲁肃座船\鲁肃座船.blend: CAM_01_船头四分之三, CAM_02_船尾四分之三, CAM_03_左舷侧视, CAM_04_俯视, CAM_05_船头第一人称, CAM_06_甲板回望将军舱, CAM_07_将军舱内, CAM_08_舵与橹
+C:\Users\pjwly\3D Objects\qiaolou_本地克隆\楼溯_第1章_巴丘瞭望\02_Blender直接搭建\07_鲁肃座船\鲁肃座船.blend: CAM_01_船头四分之三, CAM_02_船尾四分之三, CAM_03_左舷侧视, CAM_04_俯视, CAM_05_船头第一人称, CAM_06_甲板回望将军舱, CAM_07_将军舱内, CAM_08_舵与橹
+C:\Users\pjwly\3D Objects\qiaolou_本地克隆\楼溯_第1章_巴丘瞭望\02_Blender直接搭建\07_鲁肃座船\鲁肃座船.blend: CAM_01_船头四分之三, CAM_02_船尾四分之三, CAM_03_左舷侧视, CAM_04_俯视, CAM_05_船头第一人称, CAM_06_甲板回望将军舱, CAM_07_将军舱内, CAM_08_舵与橹

@@ -1,0 +1,873 @@
+{
+ "sceneId": "Q1",
+ "title": {
+  "zh": "第一幕 江东局势",
+  "en": "Act I · The State of Jiangdong"
+ },
+ "caption": {
+  "zh": "建安十三年（208年）秋八月 · 柴桑",
+  "en": "Eighth month, autumn, 13th year of Jian'an (208) · Chaisang"
+ },
+ "map": {
+  "centerB": {
+   "x": 17.4,
+   "y": 3.0,
+   "z": 1.148
+  },
+  "sizeEW": 1.6,
+  "sizeNS": 1.1,
+  "lonMin": 110.5,
+  "lonMax": 120.8,
+  "latMin": 28.3,
+  "latMax": 34.6,
+  "flipU": false,
+  "flipV": false,
+  "southUp": true
+ },
+ "spawn": {
+  "pos": {
+   "x": 17.4,
+   "y": 3.95,
+   "z": 0.86
+  },
+  "lookAt": {
+   "x": 17.4,
+   "y": 3.0,
+   "z": 1.2
+  }
+ },
+ "riverbankB": {
+  "x": 22.0,
+  "y": -30.0,
+  "z": 0.0
+ },
+ "places": [
+  {
+   "id": "xu",
+   "zh": "许",
+   "en": "Xu",
+   "lon": 113.85,
+   "lat": 34.03
+  },
+  {
+   "id": "ye",
+   "zh": "邺·玄武池",
+   "en": "Ye · Xuanwu Pool",
+   "lon": 114.4,
+   "lat": 34.42
+  },
+  {
+   "id": "wan",
+   "zh": "宛",
+   "en": "Wan",
+   "lon": 112.53,
+   "lat": 33.0
+  },
+  {
+   "id": "xinye",
+   "zh": "新野",
+   "en": "Xinye",
+   "lon": 112.36,
+   "lat": 32.52
+  },
+  {
+   "id": "fancheng",
+   "zh": "樊",
+   "en": "Fan",
+   "lon": 112.3,
+   "lat": 32.2
+  },
+  {
+   "id": "xiangyang",
+   "zh": "襄阳",
+   "en": "Xiangyang",
+   "lon": 112.0,
+   "lat": 31.95
+  },
+  {
+   "id": "jiangling",
+   "zh": "江陵",
+   "en": "Jiangling",
+   "lon": 112.2,
+   "lat": 30.35
+  },
+  {
+   "id": "jiangxia",
+   "zh": "江夏",
+   "en": "Jiangxia",
+   "lon": 114.3,
+   "lat": 30.55
+  },
+  {
+   "id": "chaisang",
+   "zh": "柴桑",
+   "en": "Chaisang",
+   "lon": 115.98,
+   "lat": 29.7
+  },
+  {
+   "id": "poyang",
+   "zh": "鄱阳",
+   "en": "Poyang",
+   "lon": 116.68,
+   "lat": 29.0
+  },
+  {
+   "id": "danyang",
+   "zh": "黟、歙",
+   "en": "Yi & She",
+   "lon": 118.2,
+   "lat": 29.9
+  },
+  {
+   "id": "hefei",
+   "zh": "合肥",
+   "en": "Hefei",
+   "lon": 117.25,
+   "lat": 31.85
+  },
+  {
+   "id": "jingkou",
+   "zh": "京口",
+   "en": "Jingkou",
+   "lon": 119.45,
+   "lat": 32.2
+  },
+  {
+   "id": "wu",
+   "zh": "吴",
+   "en": "Wu",
+   "lon": 120.55,
+   "lat": 31.3
+  }
+ ],
+ "dispatches": [
+  {
+   "id": "d01",
+   "object": "Q1_军报_01_江夏捷报",
+   "title": {
+    "zh": "江夏来报",
+    "en": "From Jiangxia"
+   },
+   "text": {
+    "zh": "江夏来报：我军破江夏，黄祖已被斩首，虏其男女数万口。",
+    "en": "From Jiangxia: our army has broken Jiangxia. Huang Zu is beheaded; tens of thousands of men and women are taken."
+   },
+   "mapEvent": "jiangxia_push",
+   "card": "KC-Q1-04",
+   "flashback": true,
+   "after": [
+    "m_huangzu",
+    "m_door",
+    "m_heard"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d02",
+   "object": "Q1_军报_02_刘琦守江夏",
+   "title": {
+    "zh": "荆州来报",
+    "en": "From Jing Province"
+   },
+   "text": {
+    "zh": "荆州来报：刘表长子刘琦，请代黄祖之任，已为江夏太守，收拾黄祖余众。",
+    "en": "From Jing: Liu Biao's eldest son Liu Qi has asked to take Huang Zu's post. He is now Administrator of Jiangxia, gathering what is left of Huang Zu's men."
+   },
+   "mapEvent": "jiangxia_retreat",
+   "card": "KC-Q1-09",
+   "flashback": false,
+   "after": [
+    "m_shut",
+    "m_qi"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d03",
+   "object": "Q1_军报_03_北方",
+   "title": {
+    "zh": "北方来报",
+    "en": "From the North"
+   },
+   "text": {
+    "zh": "北方来报：曹操去年北征乌桓，已平。河北再无敌手。",
+    "en": "From the North: Cao Cao marched on the Wuhuan last year and has crushed them. North of the river, no one is left to oppose him."
+   },
+   "mapEvent": "north_1",
+   "card": "",
+   "flashback": false,
+   "after": [],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d04",
+   "object": "Q1_军报_04_邺城",
+   "title": {
+    "zh": "邺城来报",
+    "en": "From Ye"
+   },
+   "text": {
+    "zh": "邺城来报：正月，曹操还邺，凿玄武池，操练水军。",
+    "en": "From Ye: in the first month Cao Cao returned to Ye, dug the Xuanwu Pool and began drilling a navy."
+   },
+   "mapEvent": "north_2",
+   "card": "KC-Q1-05",
+   "flashback": false,
+   "after": [
+    "m_navy"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d05",
+   "object": "Q1_军报_07_许都",
+   "title": {
+    "zh": "许都来报",
+    "en": "From Xu"
+   },
+   "text": {
+    "zh": "许都来报：六月，朝廷罢三公，以曹操为丞相。",
+    "en": "From Xu: in the sixth month the court abolished the Three Excellencies and made Cao Cao Chancellor."
+   },
+   "mapEvent": "xu_chancellor",
+   "card": "KC-Q1-10",
+   "flashback": false,
+   "after": [
+    "m_xu"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "Q1_军报_04_邺城",
+   "cloneOffset": {
+    "x": 0,
+    "y": -0.12,
+    "z": 0
+   }
+  },
+  {
+   "id": "d06",
+   "object": "Q1_军报_06_丹阳",
+   "title": {
+    "zh": "丹阳来报",
+    "en": "From Danyang"
+   },
+   "text": {
+    "zh": "丹阳来报：贺齐进讨黟、歙，山中诸寨尚未平定。",
+    "en": "From Danyang: He Qi presses on against Yi and She. The mountain strongholds are not yet subdued."
+   },
+   "mapEvent": "danyang_camp",
+   "card": "KC-Q1-06",
+   "flashback": false,
+   "after": [
+    "m_hills"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d07",
+   "object": "Q1_军报_05_荆州",
+   "title": {
+    "zh": "宛城斥候",
+    "en": "Scouts at Wan"
+   },
+   "text": {
+    "zh": "斥候报：七月，曹军出宛，南向新野。前锋多少，众说不一。",
+    "en": "Scouts report: in the seventh month Cao's army left Wan, heading south toward Xinye. Accounts of the vanguard's size disagree."
+   },
+   "mapEvent": "wan_south",
+   "card": "",
+   "flashback": false,
+   "after": [
+    "m_wan"
+   ],
+   "late": false,
+   "fallToken": "",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  },
+  {
+   "id": "d08",
+   "object": "Q1_军报_08_襄阳急报",
+   "title": {
+    "zh": "襄阳急报",
+    "en": "Urgent, from Xiangyang"
+   },
+   "text": {
+    "zh": "襄阳急报：八月，荆州牧刘表病卒。其子刘琮代立。",
+    "en": "Urgent from Xiangyang: in the eighth month Liu Biao, Governor of Jing, died of illness. His son Liu Cong has succeeded him."
+   },
+   "mapEvent": "xiangyang_death",
+   "card": "KC-Q1-11",
+   "flashback": false,
+   "after": [
+    "m_biao1",
+    "m_biao2"
+   ],
+   "late": true,
+   "fallToken": "Q1_木签_刘表",
+   "cloneOf": "Q1_军报_06_丹阳",
+   "cloneOffset": {
+    "x": -0.17,
+    "y": 0.82,
+    "z": 0
+   }
+  }
+ ],
+ "tokens": [
+  {
+   "object": "Q1_木签_曹",
+   "label": {
+    "zh": "曹",
+    "en": "Cao"
+   },
+   "target": "wan",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "tint": "",
+   "tintMat": ""
+  },
+  {
+   "object": "Q1_木签_刘表",
+   "label": {
+    "zh": "刘表",
+    "en": "Liu Biao"
+   },
+   "target": "xiangyang",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "tint": "",
+   "tintMat": ""
+  },
+  {
+   "object": "Q1_木签_刘琦",
+   "label": {
+    "zh": "刘琦",
+    "en": "Liu Qi"
+   },
+   "target": "jiangxia",
+   "cloneOf": "Q1_木签_刘表",
+   "cloneOffset": {
+    "x": 0.012,
+    "y": -0.01,
+    "z": 0
+   },
+   "tint": "#DBC27F",
+   "tintMat": "签_刘表"
+  },
+  {
+   "object": "Q1_木签_刘备",
+   "label": {
+    "zh": "刘备",
+    "en": "Liu Bei"
+   },
+   "target": "fancheng",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "tint": "",
+   "tintMat": ""
+  },
+  {
+   "object": "Q1_木签_孙",
+   "label": {
+    "zh": "孙",
+    "en": "Sun"
+   },
+   "target": "chaisang",
+   "cloneOf": "",
+   "cloneOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "tint": "",
+   "tintMat": ""
+  }
+ ],
+ "classics": [
+  {
+   "object": "Q1_典籍_孙子",
+   "title": {
+    "zh": "孙子 · 计",
+    "en": "Sunzi · Calculations"
+   },
+   "text": {
+    "zh": "兵者，国之大事，死生之地，存亡之道，不可不察也。",
+    "en": "War is a grave matter of state: the ground of life and death, the road to survival or ruin. It must be examined."
+   },
+   "after": [
+    "m_sunzi"
+   ],
+   "card": "KC-Q1-01"
+  },
+  {
+   "object": "Q1_典籍_国语",
+   "title": {
+    "zh": "国语 · 吴语",
+    "en": "Guoyu · Discourses of Wu"
+   },
+   "text": {
+    "zh": "吴王夫差起师伐越，越王句践起师逆之。",
+    "en": "King Fuchai of Wu raised an army against Yue; King Goujian of Yue raised an army to meet him."
+   },
+   "after": [
+    "m_guoyu"
+   ],
+   "card": "KC-Q1-02"
+  },
+  {
+   "object": "Q1_典籍_太史公书",
+   "title": {
+    "zh": "太史公书 · 项羽本纪",
+    "en": "The Grand Historian · Annals of Xiang Yu"
+   },
+   "text": {
+    "zh": "天亡我，非用兵之罪也。",
+    "en": "It is Heaven that destroys me — not any fault of my generalship."
+   },
+   "after": [
+    "m_xiangyu"
+   ],
+   "card": "KC-Q1-03"
+  },
+  {
+   "object": "Q1_典籍_六韬",
+   "title": {
+    "zh": "六韬",
+    "en": "Six Secret Teachings"
+   },
+   "text": {
+    "zh": "（卷册）",
+    "en": "(a bundle of slips)"
+   },
+   "after": [
+    "m_later"
+   ],
+   "card": ""
+  },
+  {
+   "object": "Q1_典籍_左传",
+   "title": {
+    "zh": "左传",
+    "en": "Zuo Zhuan"
+   },
+   "text": {
+    "zh": "（卷册）",
+    "en": "(a bundle of slips)"
+   },
+   "after": [
+    "m_later"
+   ],
+   "card": ""
+  }
+ ],
+ "lines": [
+  {
+   "id": "m_huangzu",
+   "speaker": "独白",
+   "zh": "黄祖死了。父亲死在他部下的箭下，十七年了。",
+   "en": "Huang Zu is dead. Seventeen years since my father fell to his men's arrows."
+  },
+  {
+   "id": "m_door",
+   "speaker": "独白",
+   "zh": "可江夏只是一扇门。门后面，是荆州。",
+   "en": "But Jiangxia is only a door. Behind it lies Jing."
+  },
+  {
+   "id": "m_heard",
+   "speaker": "独白",
+   "zh": "先除黄祖，再伐刘表——这句话，我八年前就听过了。",
+   "en": "First remove Huang Zu, then strike Liu Biao — I heard those words eight years ago."
+  },
+  {
+   "id": "m_shut",
+   "speaker": "独白",
+   "zh": "门开了一条缝，又被人关上了。",
+   "en": "The door opened a crack — and someone shut it again."
+  },
+  {
+   "id": "m_navy",
+   "speaker": "独白",
+   "zh": "北人练水军。他不是练给黄河看的。",
+   "en": "Northerners drilling a navy. That is not for the Yellow River."
+  },
+  {
+   "id": "m_hills",
+   "speaker": "独白",
+   "zh": "东边的山里，也还要人。",
+   "en": "The hills in the east still need men too."
+  },
+  {
+   "id": "m_tokens",
+   "speaker": "提示",
+   "zh": "签筒里五枚木签：曹、刘表、刘琦、刘备、孙。按军报所写之处，放上帛图。",
+   "en": "Five tallies in the holder: Cao, Liu Biao, Liu Qi, Liu Bei, Sun. Place each on the map where the reports put them."
+  },
+  {
+   "id": "m_place1",
+   "speaker": "独白",
+   "zh": "曹在宛，刘表在襄阳，刘琦在江夏，刘备寄在樊城。我在下游。",
+   "en": "Cao at Wan. Liu Biao at Xiangyang, Liu Qi at Jiangxia, Liu Bei a guest at Fan. And I am downstream."
+  },
+  {
+   "id": "m_place2",
+   "speaker": "独白",
+   "zh": "水往东流。从来都是上游的人先到。",
+   "en": "Water flows east. Those upstream always arrive first."
+  },
+  {
+   "id": "m_goout",
+   "speaker": "提示",
+   "zh": "走出书斋，穿过南庑的院门，往东南侧门去江岸。",
+   "en": "Leave the study, go through the gate in the south gallery, and out the southeast side gate to the river."
+  },
+  {
+   "id": "m_sunzi",
+   "speaker": "独白",
+   "zh": "死生之地。……江夏是门，柴桑才是地。",
+   "en": "The ground of life and death… Jiangxia is a door. Chaisang is the ground."
+  },
+  {
+   "id": "m_guoyu",
+   "speaker": "独白",
+   "zh": "吴也曾强过越。后来亡的，却是吴。",
+   "en": "Wu was once stronger than Yue. Yet it was Wu that fell."
+  },
+  {
+   "id": "m_xiangyu",
+   "speaker": "独白",
+   "zh": "项羽也曾天下无敌。",
+   "en": "Xiang Yu, too, once had no equal under heaven."
+  },
+  {
+   "id": "m_later",
+   "speaker": "独白",
+   "zh": "这一卷，留到用得着的时候再读。",
+   "en": "This one can wait until I need it."
+  },
+  {
+   "id": "m_unroll",
+   "speaker": "提示",
+   "zh": "展开帛图，再读案角的军报。",
+   "en": "Unroll the silk map, then read the reports at the corner of the desk."
+  },
+  {
+   "id": "fb_cap",
+   "speaker": "字幕",
+   "zh": "建安五年（200年）· 吴",
+   "en": "5th year of Jian'an (200) · Wu"
+  },
+  {
+   "id": "fb_1",
+   "speaker": "周瑜",
+   "zh": "将军，这位是临淮东城鲁子敬。子敬之才，足以辅佐当世。",
+   "en": "General, this is Lu Zijing of Dongcheng in Linhuai. His talent can serve our age."
+  },
+  {
+   "id": "fb_2",
+   "speaker": "周瑜",
+   "zh": "他家有两囷米，各三千斛。他只指了一指——一整囷，就给了我。",
+   "en": "His family had two granaries, three thousand hu each. He just pointed — and gave me one whole granary."
+  },
+  {
+   "id": "fb_3",
+   "speaker": "孙权",
+   "zh": "如今汉室倾危，四方纷扰。我承父兄余业，想建齐桓、晋文那样的功业。先生有什么教我？",
+   "en": "The Han house totters and the realm is in turmoil. I inherit what my father and brother left me, and I would achieve what Duke Huan and Duke Wen achieved. What would you teach me?"
+  },
+  {
+   "id": "fb_4",
+   "speaker": "鲁肃",
+   "zh": "昔日高帝想尊奉义帝而做不到，是因为有项羽。如今的曹操，就是当年的项羽——将军又怎能做齐桓、晋文？",
+   "en": "Gaozu once wished to serve the Righteous Emperor and could not, because of Xiang Yu. Cao Cao today is Xiang Yu of old — how could you become a Duke Huan or a Duke Wen?"
+  },
+  {
+   "id": "fb_5",
+   "speaker": "鲁肃",
+   "zh": "为将军计，只有鼎足江东，静观天下之变。先除黄祖，再伐刘表，把长江上下尽数据住。",
+   "en": "My counsel: stand firm in Jiangdong as one leg of a tripod and watch the realm change. Remove Huang Zu, strike Liu Biao, and hold the whole of the Yangzi."
+  },
+  {
+   "id": "fb_6",
+   "speaker": "孙权",
+   "zh": "我尽力于一方，只望辅佐汉室。先生这话，不是我敢想的。",
+   "en": "I give my strength to one region only to aid the Han. What you say is beyond what I dare to think."
+  },
+  {
+   "id": "fb_7",
+   "speaker": "独白",
+   "zh": "我说不敢想。可那一夜，我没有睡着。",
+   "en": "I said I did not dare. But that night, I did not sleep."
+  },
+  {
+   "id": "fb_note",
+   "speaker": "提示",
+   "zh": "（回忆场景：厅堂、鲁家庄园、后堂合榻，待接入）",
+   "en": "(Flashback scenes — hall, Lu estate, the shared couch — to be connected)"
+  },
+  {
+   "id": "rb_cap",
+   "speaker": "字幕",
+   "zh": "江岸，雾已渐散",
+   "en": "The riverbank. The mist is lifting."
+  },
+  {
+   "id": "rb_1",
+   "speaker": "水军校尉",
+   "zh": "举桨——齐！",
+   "en": "Oars up — together!"
+  },
+  {
+   "id": "rb_2",
+   "speaker": "独白",
+   "zh": "江东的船，江东的人。",
+   "en": "Jiangdong's ships. Jiangdong's men."
+  },
+  {
+   "id": "rb_3",
+   "speaker": "独白",
+   "zh": "可要是曹操得了荆州的水军，顺江而下……这条江，就不是我的屏障，是他的路。",
+   "en": "But if Cao Cao takes Jing's navy and comes down the river… this river is no longer my shield. It is his road."
+  },
+  {
+   "id": "end",
+   "speaker": "字幕",
+   "zh": "第一幕 完",
+   "en": "End of Act I"
+  },
+  {
+   "id": "m_qi",
+   "speaker": "独白",
+   "zh": "一个在襄阳，一个在江夏。父子之间，隔着半个荆州。",
+   "en": "One son at Xiangyang, one at Jiangxia. Half of Jing lies between them."
+  },
+  {
+   "id": "m_xu",
+   "speaker": "独白",
+   "zh": "丞相。……他如今用的，是天子的名义。",
+   "en": "Chancellor. ...Now he speaks in the Son of Heaven's name."
+  },
+  {
+   "id": "m_wan",
+   "speaker": "独白",
+   "zh": "多少人，说不准。说得准的，只有方向。",
+   "en": "How many, no one can say. Only the direction is certain."
+  },
+  {
+   "id": "m_urgent",
+   "speaker": "军吏",
+   "zh": "主公——襄阳急报！",
+   "en": "My lord — urgent, from Xiangyang!"
+  },
+  {
+   "id": "m_urgent_clue",
+   "speaker": "提示",
+   "zh": "军吏送来一封急报，就放在案上。",
+   "en": "The clerk has set an urgent report on the desk."
+  },
+  {
+   "id": "m_biao1",
+   "speaker": "独白",
+   "zh": "刘表死了。",
+   "en": "Liu Biao is dead."
+  },
+  {
+   "id": "m_biao2",
+   "speaker": "独白",
+   "zh": "荆州，要换主人了。",
+   "en": "Jing Province will have a new master."
+  },
+  {
+   "id": "m_southup",
+   "speaker": "提示",
+   "zh": "汉人画地图，南在上、北在下。曹军从靠近你的一侧压过来。",
+   "en": "Han maps put south at the top. Cao's army presses in from the edge nearest you."
+  }
+ ],
+ "cards": [
+  {
+   "id": "KC-Q1-01",
+   "tag": "B",
+   "title": {
+    "zh": "孙权读过的书",
+    "en": "What Sun Quan read"
+   },
+   "body": {
+    "zh": "《吕蒙传》裴注引《江表传》：孙权自述少时读《诗》《书》《礼记》《左传》《国语》，统事以来读三史与诸家兵书，并劝吕蒙「宜急读孙子、六韬、左传、国语及三史」。书放在这张案上，是本作的推演。",
+    "en": "Pei Songzhi's note to the Biography of Lü Meng, quoting the Jiangbiao Zhuan: Sun Quan said he had read the Odes, Documents, Rites, Zuo Zhuan and Guoyu in youth, and the Three Histories and military classics after taking power. Their place on this desk is the game's reconstruction."
+   }
+  },
+  {
+   "id": "KC-Q1-02",
+   "tag": "A",
+   "title": {
+    "zh": "汉代的书",
+    "en": "Books in the Han"
+   },
+   "body": {
+    "zh": "汉代书籍多写在竹木简上，以编绳串连成卷，篇题常写在首简背面。山东临沂银雀山汉墓出土过《孙子》《六韬》竹简。",
+    "en": "Han books were mostly written on bamboo or wooden slips bound into rolls, with the chapter title often on the back of the first slip. Slips of the Sunzi and Liutao were excavated at Yinqueshan, Linyi."
+   }
+  },
+  {
+   "id": "KC-Q1-03",
+   "tag": "A",
+   "title": {
+    "zh": "《太史公书》",
+    "en": "The Grand Historian's Book"
+   },
+   "body": {
+    "zh": "「史记」这个书名是后来才通行的，汉末多称《太史公书》。「三史」通常指《太史公书》《汉书》《东观汉记》。",
+    "en": "The title Shiji became standard later; in the late Han it was usually called the Grand Historian's Book. The 'Three Histories' usually meant it, the Hanshu and the Dongguan Hanji."
+   }
+  },
+  {
+   "id": "KC-Q1-04",
+   "tag": "A",
+   "title": {
+    "zh": "江夏之战",
+    "en": "The battle of Jiangxia"
+   },
+   "body": {
+    "zh": "建安十三年春，孙权再征黄祖，破江夏，斩黄祖（《吴主传》）。黄祖死后，刘表以长子刘琦为江夏太守（《诸葛亮传》）。",
+    "en": "Spring 208: Sun Quan attacked Huang Zu again, broke Jiangxia and killed him (Annals of the Lord of Wu). Liu Biao then made his son Liu Qi Administrator of Jiangxia (Biography of Zhuge Liang)."
+   }
+  },
+  {
+   "id": "KC-Q1-05",
+   "tag": "A",
+   "title": {
+    "zh": "玄武池",
+    "en": "The Xuanwu Pool"
+   },
+   "body": {
+    "zh": "建安十三年正月，曹操还邺，作玄武池以练水军；七月南征刘表（《武帝纪》）。",
+    "en": "First month of 208: Cao Cao returned to Ye and dug the Xuanwu Pool to train a navy; in the seventh month he marched south against Liu Biao (Annals of Emperor Wu)."
+   }
+  },
+  {
+   "id": "KC-Q1-06",
+   "tag": "A",
+   "title": {
+    "zh": "贺齐讨黟、歙",
+    "en": "He Qi in Yi and She"
+   },
+   "body": {
+    "zh": "同年孙权使贺齐讨黟、歙，分歙县置始新、新定等县，立新都郡（《吴主传》）。月份史书未载。",
+    "en": "The same year Sun Quan sent He Qi against Yi and She, carving new counties out of She to form Xindu Commandery (Annals of the Lord of Wu). The month is not recorded."
+   }
+  },
+  {
+   "id": "KC-Q1-07",
+   "tag": "A",
+   "title": {
+    "zh": "项羽之喻",
+    "en": "The Xiang Yu comparison"
+   },
+   "body": {
+    "zh": "鲁肃初见孙权时说：「今之曹操，犹昔项羽，将军何由得为桓文乎？」（《鲁肃传》）",
+    "en": "At their first private meeting Lu Su told Sun Quan that Cao Cao was the Xiang Yu of the day, so Sun could never be a Duke Huan or Wen (Biography of Lu Su)."
+   }
+  },
+  {
+   "id": "KC-Q1-08",
+   "title": {
+    "zh": "上南下北的帛图",
+    "en": "A south-up map"
+   },
+   "body": {
+    "zh": "马王堆三号墓（前168年）出土的《地形图》《驻军图》画在帛上，以南为上。本作帛图沿用这一画法；水系、城邑位置按今地理示意。",
+    "en": "The silk maps from Mawangdui Tomb 3 (168 BC) put south at the top. This map follows that convention; rivers and towns are placed schematically on modern geography."
+   },
+   "tag": "A"
+  },
+  {
+   "id": "KC-Q1-09",
+   "title": {
+    "zh": "刘琦与刘琮",
+    "en": "Liu Qi and Liu Cong"
+   },
+   "body": {
+    "zh": "刘表长子刘琦不得于继母蔡氏，黄祖死后求代其任，出为江夏太守；幼子刘琮留在襄阳。荆州由此一分为二。",
+    "en": "Liu Biao's eldest son Liu Qi, out of favour with his stepmother Lady Cai, asked to replace Huang Zu and became Administrator of Jiangxia; the younger son Liu Cong stayed at Xiangyang. Jing was split in two."
+   },
+   "tag": "A"
+  },
+  {
+   "id": "KC-Q1-10",
+   "title": {
+    "zh": "曹操为丞相",
+    "en": "Cao Cao becomes Chancellor"
+   },
+   "body": {
+    "zh": "建安十三年，汉罢三公官，置丞相、御史大夫；夏六月，以曹操为丞相。（《三国志·武帝纪》）",
+    "en": "In 208 the Han abolished the Three Excellencies and created the posts of Chancellor and Imperial Counsellor; in the sixth month Cao Cao became Chancellor. (Sanguozhi, Annals of Emperor Wu)"
+   },
+   "tag": "A"
+  },
+  {
+   "id": "KC-Q1-11",
+   "title": {
+    "zh": "刘表之死",
+    "en": "The death of Liu Biao"
+   },
+   "body": {
+    "zh": "秋七月，曹操南征刘表。八月，表卒，其子琮代，屯襄阳，刘备屯樊。（《三国志·武帝纪》）消息传到江东，鲁肃请命前往吊丧，以观其变。（《吴主传》）",
+    "en": "In the seventh month Cao Cao marched south against Liu Biao. In the eighth month Biao died and his son Cong succeeded him at Xiangyang, with Liu Bei at Fan. When the news reached Jiangdong, Lu Su asked to go as mourner and observe. (Sanguozhi)"
+   },
+   "tag": "A"
+  }
+ ]
+}
